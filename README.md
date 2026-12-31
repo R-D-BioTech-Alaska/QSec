@@ -20,6 +20,10 @@
 
 ---
 
+##### Update *1.0* will be released soon. Qsa's internal work has moved far beyond what is publicly available (0.5.0 will be available soon), which makes releasing updates for it's attached workings difficult. 
+
+---
+
 ## What QSec Can Prove Today
 
 QSec is a security and evidence layer for systems where ordinary endpoint security is not enough. It separates the application requesting work, the runtime performing it, and the security layer deciding whether the resulting evidence is acceptable.
